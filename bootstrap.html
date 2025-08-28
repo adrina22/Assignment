@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bootstrap Example</title>
+
+  
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    crossorigin="anonymous"
+  />
+  <style>
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #343a40; /* dark background */
+      padding: 10px 20px;
+    }
+    
+    .navbar .logo h1 {
+      color: #fff;
+      margin: 0;
+      font-size: 24px;
+    }
+    
+    .navbar .menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar .menu li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    
+    .navbar .menu li a:hover {
+      color: #ffc107; /* yellow on hover */
+    }
+    
+    /* Footer */
+    footer {
+      background: #343a40;
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+      margin: 0 8px;
+      transition: color 0.3s ease;
+    }
+    
+    footer a:hover {
+      color: #fff;
+    }
+    </style>
+</head>
+<body>
+  
+  <nav class="navbar">
+    <div class="logo">
+      <h1>ePortfolio</h1>
+    </div>
+ 
+    <ul class="menu">
+      <li><a href="#">Full Stack</a></li>
+      <li><a href="html.html">HTML</a></li>
+      <li><a href="css.html">CSS</a></li>
+      <li><a href="bootstrap.html">Boot Strap</a></li>
+      <li><a href="javascript.html">Java Script</a></li>
+    </ul>
+  </nav>
+  <!-- Page Header -->
+  <div class="page-header">
+    <h1>Bootstrap</h1>
+    <p>
+      Bootstrap is a popular front-end framework that helps developers build responsive 
+      and mobile-first websites quickly. It comes with ready-to-use components like 
+      navbars, forms, buttons, and carousels that make web development faster and easier.
+    </p>
+  </div>
+
+  <!-- Carousel -->
+  <div id="carouselExampleDark" class="carousel carousel-dark slide container mb-5" data-bs-ride="carousel">
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#carouselExampleDark" data-bs-slide-to="2"></button>
+    </div>
+
+    <div class="carousel-inner">
+      <div class="carousel-item active" data-bs-interval="4000">
+        <img src="public/5-AI-Advancements-to-Expect-in-the-Next-10-Years-scaled-1.jpeg" class="d-block w-100" alt="AI Future">
+      </div>
+      <div class="carousel-item" data-bs-interval="4000">
+        <img src="public/A_futuristic_humanoid_robot_painting_a_full-body_p.jpg" class="d-block w-100" alt="Humanoid Robot">
+      </div>
+      <div class="carousel-item">
+        <img src="public/478d3b6d-6c18-4397-ab51-17a172ccf24a.png" class="d-block w-100" alt="AI Graphic">
+      </div>
+    </div>
+
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleDark" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+  <footer class="text-center mt-5 py-4 bg-dark text-white shadow-sm">
+    <p>©️ 2025 My ePortfolio | Designed with Bootstrap</p>
+    <div class="mt-2">
+      <a href="#" class="text-white me-2">Twitter</a>
+      <a href="#" class="text-white me-2">Instagram</a>
+      <a href="#" class="text-white">Facebook</a>
+    </div>
+  </footer>
+
+  <script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+  integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+  crossorigin="anonymous"
+></script>  
+</body>
+</html>
+
+  
+

@@ -1,0 +1,240 @@
+/* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6f9;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Heading & Paragraph */
+h2 {
+  margin-top: 20px;
+  color: #333;
+}
+
+p {
+  max-width: 650px;
+  text-align: center;
+  font-size: 16px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Form Section */
+.booking-section {
+  margin-top: 10px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.booking-form {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 350px;
+}
+
+.booking-form h1 {
+  text-align: center;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.form-fillup {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-fillup label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-fillup input,
+.form-fillup textarea,
+.form-fillup button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+.form-fillup input:focus,
+.form-fillup textarea:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 4px rgba(0, 123, 255, 0.3);
+}
+
+/* Radio Buttons */
+.radio-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.radio-options label {
+  font-weight: normal;
+  color: #444;
+}
+
+/* Range Slider */
+input[type="range"] {
+  width: 100%;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* Checkbox */
+.form-fillup input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+/* Submit Button *//* General Page Styling */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #74ebd5, #9face6); /* nice gradient background */
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Heading & Paragraph */
+h2 {
+  margin-top: 30px;
+  color: #222;
+  font-size: 26px;
+}
+
+p {
+  max-width: 650px;
+  text-align: center;
+  font-size: 16px;
+  color: #fff;
+  line-height: 1.6;
+  margin-bottom: 25px;
+}
+
+/* Form Section */
+.booking-section {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+.booking-form {
+  background: #fff;
+  padding: 25px 30px;
+  border-radius: 12px;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+  width: 360px;
+}
+
+.booking-form h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Input Fields */
+.form-fillup {
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-fillup label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #333;
+}
+
+.form-fillup input,
+.form-fillup textarea,
+.form-fillup button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+
+/* Focus Effects */
+.form-fillup input:focus,
+.form-fillup textarea:focus {
+  border-color: #6c63ff;
+  box-shadow: 0 0 4px rgba(108, 99, 255, 0.5);
+}
+
+/* Radio Buttons */
+.radio-options {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.radio-options label {
+  font-weight: normal;
+  color: #444;
+}
+
+/* Range Slider */
+input[type="range"] {
+  width: 100%;
+}
+
+/* Textarea */
+textarea {
+  resize: none;
+  height: 80px;
+}
+
+/* Checkbox */
+.form-fillup input[type="checkbox"] {
+  width: auto;
+  margin-right: 8px;
+}
+
+/* Submit Button */
+button {
+  background: #6c63ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+
+button:hover {
+  background: #5548c8;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  border: none;
+}
+
+button:hover {
+  background: #0056b3;
+}

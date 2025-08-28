@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Form</title>
+    <link rel="stylesheet" href="css.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous" />
+       
+</head>
+<style>
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: #343a40; /* dark background */
+      padding: 10px 20px;
+    }
+    
+    .navbar .logo h1 {
+      color: #fff;
+      margin: 0;
+      font-size: 24px;
+    }
+    
+    .navbar .menu {
+      list-style: none;
+      display: flex;
+      gap: 20px;
+      margin: 0;
+      padding: 0;
+    }
+    
+    .navbar .menu li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    
+    .navbar .menu li a:hover {
+      color: #ffc107; /* yellow on hover */
+    }
+    
+    /* Footer */
+    footer {
+      background: #343a40;
+      color: #fff;
+      text-align: center;
+      padding: 20px 10px;
+    }
+    
+    footer a {
+      color: #ffc107;
+      text-decoration: none;
+      margin: 0 8px;
+      transition: color 0.3s ease;
+    }
+    
+    footer a:hover {
+      color: #fff;
+    }
+    </style>
+<body>
+    <nav class="navbar">
+        <div class="logo">
+          <h1>ePortfolio</h1>
+        </div>
+     
+        <ul class="menu">
+          <li><a href="#">Full Stack</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="bootstrap.html">Boot Strap</a></li>
+          <li><a href="javascript.html">Java Script</a></li>
+        </ul>
+      </nav>
+    <h2>JavaScript</h2>
+    <p> JavaScript is a programming language that makes websites interactive and dynamic. <br> While HTML structures a
+        webpage and CSS styles it, JavaScript adds behavior, such as form validation, animations, and real-time updates.
+        <br> It allows pages to respond to user actions, making websites more engaging and user-friendly.</p>
+
+    <section id="book" class="booking-section">
+        <form id="bookingForm" class="booking-form">
+            <h1>Register Form</h1>
+
+            <div class="form-fillup">
+                <label for="name">Full Name</label>
+                <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-fillup">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="Enter your email" required>
+            </div>
+
+            <div class="form-fillup">
+                <label for="age">Age: <span id="ageValue">18</span></label>
+                <input type="range" id="age" name="age" min="10" max="60" value="18" required>
+            </div>
+
+            <div class="form-fillup">
+                <label>Course</label>
+                <div class="radio-options">
+                    <label><input type="radio" name="course" value="Web Development" required> Web Development</label>
+                    <label><input type="radio" name="course" value="Python"> Python</label>
+                    <label><input type="radio" name="course" value="Django"> Django</label>
+                </div>
+            </div>
+
+            <div class="form-fillup">
+                <label for="guest">Message</label>
+                <textarea id="guest" name="guest" placeholder="Express your opinion"></textarea>
+            </div>
+
+            <div class="form-fillup">
+                <input type="checkbox" id="tick" required>
+                <label for="tick">I agree with the terms and conditions.</label>
+            </div>
+
+            <div class="form-fillup">
+                <button type="submit">Submit</button>
+            </div>
+        </form>
+    </section>
+
+    <footer class="text-center mt-5 py-4 bg-dark text-white shadow-sm">
+        <p>©️ 2025 My ePortfolio | Designed with Bootstrap</p>
+        <div class="mt-2">
+            <a href="#" class="text-white me-2">Twitter</a>
+            <a href="#" class="text-white me-2">Instagram</a>
+            <a href="#" class="text-white">Facebook</a>
+        </div>
+    </footer>
+    <script src="javascript.js"></script>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>

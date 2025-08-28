@@ -1,0 +1,124 @@
+/* General Styles */
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #343a40;
+  padding: 15px 30px;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.navbar .logo h1 {
+  color: #fff;
+  margin: 0;
+  font-size: 24px;
+}
+
+.navbar .menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar .menu li {
+  margin-left: 20px;
+}
+
+.navbar .menu li a {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.navbar .menu li a:hover {
+  color: #ff9800;
+}
+
+/* FullStack Section */
+.fullstack-section {
+  padding: 60px 0;
+  background-color: #e9ecef;
+  text-align: center;
+}
+
+.fullstack-section .section-title {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #343a40;
+}
+
+.fullstack-section .section-text {
+  font-size: 18px;
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  line-height: 1.6;
+  color: #495057;
+}
+
+.fullstack-section .fullstack-img {
+  width: 70%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Services Section */
+#services {
+  padding: 60px 0;
+  background-color: #fff;
+}
+
+.servicesheader {
+  font-size: 28px;
+  color: #343a40;
+  margin-bottom: 40px;
+}
+
+/* Cards Styling */
+.card {
+  transition: transform 0.3s, box-shadow 0.3s;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px gray;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 15px;
+  color: #495057;
+}
+
+.btn-primary {
+  background-color: #ff9800;
+  border: none;
+  transition: background-color 0.3s;
+}
+
+.btn-primary:hover {
+  background-color: ;
+}

@@ -1,0 +1,156 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  .booking-section {
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4e73df, #1cc88a);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+  }
+  
+
+  .booking-form {
+    background: #fff;
+    padding: 30px 25px;
+    border-radius: 12px;
+    width: 100%;
+    max-width: 450px;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+  }
+  
+  
+  .booking-form h1 {
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 26px;
+    font-weight: bold;
+    color: #333;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+  }
+  
+
+  .form-fillup {
+    margin-bottom: 18px;
+    display: flex;
+    flex-direction: column;
+  }
+  
+
+  .form-fillup label {
+    font-weight: 500;
+    margin-bottom: 6px;
+    color: #444;
+  }
+  
+ 
+  .form-fillup input[type="text"],
+  .form-fillup input[type="email"],
+  .form-fillup textarea {
+    padding: 10px 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+  
+ 
+  .form-fillup input:focus,
+  .form-fillup textarea:focus {
+    border-color: #4e73df;
+    box-shadow: 0 0 5px rgba(78, 115, 223, 0.5);
+  }
+  
+  .form-fillup textarea {
+    resize: none;
+    min-height: 80px;
+  }
+  
+
+  .radio-options {
+    display: flex;
+    gap: 15px;
+    margin-top: 6px;
+  }
+  
+  .radio-options label {
+    font-size: 14px;
+    cursor: pointer;
+  }
+  
+
+  .form-fillup input[type="checkbox"] {
+    margin-right: 8px;
+    cursor: pointer;
+  }
+  
+
+  input[type="range"] {
+    -webkit-appearance: none;
+    width: 100%;
+    height: 6px;
+    border-radius: 5px;
+    background: #ddd;
+    outline: none;
+    transition: background 0.3s;
+  }
+  
+  input[type="range"]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #4e73df;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  input[type="range"]::-webkit-slider-thumb:hover {
+    background: #2e59d9;
+  }
+  
+  input[type="range"]::-moz-range-thumb {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #4e73df;
+    cursor: pointer;
+  }
+  
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    background: #4e73df;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: #2e59d9;
+  }
+  
+
+  @media (max-width: 500px) {
+    .booking-form {
+      padding: 20px;
+    }
+    .radio-options {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
